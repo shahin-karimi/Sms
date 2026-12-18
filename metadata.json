@@ -1,0 +1,6 @@
+{
+  "name": "RelaySMS",
+  "description": "On-device SMS reader and rule-based auto-forwarder for keywords and sender numbers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
